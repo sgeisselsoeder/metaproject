@@ -986,6 +986,8 @@ clone_if_missing git@gitlab.com:hsangit/research/sgeisselsoeder/neuraldrones/nd_
 clone_if_missing git@gitlab.com:hsangit/research/sgeisselsoeder/neuraldrones/frat-automate.git neuraldrones_projects/frat-automate
 # end of git-kik migration
 
+clone_if_missing https://github.com/Marvisak/VIctory.git gta6_projects/VIctory
+clone_if_missing https://github.com/trustno1-coder/VIctory-NVIDIA gta6_projects/VIctory-NVIDIA
 
 
 clone_if_missing git@gitlab.com:hsangit/aki/neuronale-netze/ws2526/material/2025_ki3_vorlesung.git 2026_ki3_projects/2026_ki3_vorlesung
