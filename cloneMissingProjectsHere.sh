@@ -989,6 +989,7 @@ clone_if_missing git@gitlab.com:hsangit/research/sgeisselsoeder/neuraldrones/fra
 clone_if_missing https://github.com/Marvisak/VIctory.git gta6_projects/VIctory
 clone_if_missing https://github.com/trustno1-coder/VIctory-NVIDIA gta6_projects/VIctory-NVIDIA
 clone_if_missing git@gitlab.com:ki64/uebersetzunglive.git uebersetzunglive
+clone_if_missing git@gitlab.com:profgeisselsoeder/liveuebersetzung.git liveuebersetzung
 
 
 clone_if_missing git@gitlab.com:hsangit/aki/neuronale-netze/ws2526/material/2025_ki3_vorlesung.git 2026_ki3_projects/2026_ki3_vorlesung
