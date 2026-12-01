@@ -993,7 +993,7 @@ clone_if_missing https://github.com/readmet3xt-lab/foxhound gta6_projects/foxhou
 clone_if_missing https://github.com/Dipuuu111/VIctory-NVIDIA-Lite gta6_projects_Vistory-NVIDIA-lite
 
 
-clone_if_missing git@gitlab.com:ki64/uebersetzunglive.git uebersetzunglive
+# clone_if_missing git@gitlab.com:ki64/uebersetzunglive.git uebersetzunglive
 clone_if_missing git@gitlab.com:profgeisselsoeder/liveuebersetzung.git liveuebersetzung
 
 
