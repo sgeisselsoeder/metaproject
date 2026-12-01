@@ -990,6 +990,7 @@ clone_if_missing https://github.com/Marvisak/VIctory.git gta6_projects/VIctory
 clone_if_missing https://github.com/trustno1-coder/VIctory-NVIDIA gta6_projects/VIctory-NVIDIA
 clone_if_missing https://github.com/mazenelnahal11/betterVIctory-Nvidia gta6_projects/betterVictory-Nvidia
 clone_if_missing https://github.com/readmet3xt-lab/foxhound gta6_projects/foxhound
+clone_if_missing https://github.com/Dipuuu111/VIctory-NVIDIA-Lite gta6_projects_Vistory-NVIDIA-lite
 
 
 clone_if_missing git@gitlab.com:ki64/uebersetzunglive.git uebersetzunglive
