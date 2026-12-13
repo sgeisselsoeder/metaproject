@@ -997,6 +997,9 @@ clone_if_missing git@github.com:sgeisselsoeder/link_apps.git siemens_projects/li
 # clone_if_missing git@gitlab.com:ki64/uebersetzunglive.git uebersetzunglive
 clone_if_missing git@gitlab.com:profgeisselsoeder/liveuebersetzung.git liveuebersetzung
 
+clone_if_missing ssh://pi@bytegeist.ddnss.de:50022/home/pi/repos/hof_rag.git hof_rag
+
+# git clone ssh://pi@bytegeist.ddnss.de:50022/home/pi/repos/${projectName}.git ${projectName}
 
 clone_if_missing git@gitlab.com:hsangit/aki/neuronale-netze/ws2526/material/2025_ki3_vorlesung.git 2026_ki3_projects/2026_ki3_vorlesung
 
