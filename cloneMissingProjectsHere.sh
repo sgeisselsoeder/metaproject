@@ -1002,6 +1002,7 @@ clone_if_missing ssh://pi@bytegeist.ddnss.de:50022/home/pi/repos/hof_rag.git hof
 # git clone ssh://pi@bytegeist.ddnss.de:50022/home/pi/repos/${projectName}.git ${projectName}
 
 clone_if_missing git@gitlab.com:hsangit/aki/neuronale-netze/ws2526/material/2025_ki3_vorlesung.git 2026_ki3_projects/2026_ki3_vorlesung
+clone_if_missing git@gitlab.com:hsangit/research/sgeisselsoeder/assistentin.git assistentin
 
 # Clone own public projects from github
 for projectName in dockerProjects multiscale spielDerNeuronen metaproject erkenntnis demo-self-driving webscrape templates-hs-ansbach network_output_unequals_probability # km3netHdf5ToHistograms
