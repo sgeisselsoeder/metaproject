@@ -913,6 +913,8 @@ clone_if_missing git@gitlab.com:ki64/fleximaus/training_arten.git fleximaus_proj
 clone_if_missing git@gitlab.com:ki64/fleximaus/automated_training.git fleximaus_projects/automated_training
 clone_if_missing git@gitlab.com:ki64/fleximaus/eval_pipeline.git fleximaus_projects/eval_pipeline
 clone_if_missing git@gitlab.com:ki64/fleximaus/training_traktor.git fleximaus_projects/training_traktor
+clone_if_missing git@ssh.bitbucket.org:fleximaus/ext-bewirtschaftungserkennung.git fleximaus_projects/ext-bewirtschaftungserkennung
+
 clone_if_missing ssh://pi@bytegeist.ddnss.de:50022/home/pi/repos/heimauto.git heimauto_projects/heimauto
 clone_if_missing ssh://pi@bytegeist.ddnss.de:50022/home/pi/repos/heimauto-monitor.git heimauto_projects/heimauto-monitor
 clone_if_missing ssh://pi@bytegeist.ddnss.de:50022/home/pi/repos/heimsprech.git heimauto_projects/heimsprech
